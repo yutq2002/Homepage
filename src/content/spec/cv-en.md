@@ -26,8 +26,9 @@
 
 1. Jingxuan Zhang\*, **Tianqi Yu**\*, et al. **XDen-1K: A Density Field Dataset of Real-World Objects.** *ECCV 2026*
 2. **Tianqi Yu**, Chenhe Du, et al. **ALFA: Biplanar X-ray Reconstruction via Anatomy-Latent Field Adaptation.** *MICCAI 2026*, Early Accept (top 9%)
-3. **Tianqi Yu**, Xuanyu Tian, et al. **SPIDER: Structure-Preferential Implicit Deep Network for Biplanar X-ray Reconstruction.** *Medical Image Analysis (MedIA)*, Under review
-4. **Tianqi Yu**, Chenhe Du, et al. **LACE: Layer-wise Adaptive Coordinate and Envelope-modulation in Multiplicative Neural Representations.** *NeurIPS 2026*, Submitted
+3. Yuyao Zhang, Qing Wu, **Tianqi Yu**, et al. **[Physics-Informed Implicit Neural Representations in Biomedical Tomography: Principles, Applications, and Reliability](https://ieeexplore.ieee.org/document/11780553).** *IEEE Reviews in Biomedical Engineering*, 2026, Early Access. DOI [10.1109/RBME.2026.3744664](https://doi.org/10.1109/RBME.2026.3744664)
+4. **Tianqi Yu**, Xuanyu Tian, et al. **SPIDER: Structure-Preferential Implicit Deep Network for Biplanar X-ray Reconstruction.** *Medical Image Analysis (MedIA)*, Under review
+5. **Tianqi Yu**, Chenhe Du, et al. **LACE: Layer-wise Adaptive Coordinate and Envelope-modulation in Multiplicative Neural Representations.** *CVPR 2027*, Submitted
 
 ---
 
