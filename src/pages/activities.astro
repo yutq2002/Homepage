@@ -5,12 +5,19 @@ import I18nKey from "../i18n/i18nKey";
 import { i18n } from "../i18n/translation";
 import MainGridLayout from "../layouts/MainGridLayout.astro";
 
+// List dated activities newest first, followed by activities without a verified date.
 const activities = [
 	{
-		album: "bjcp-taste",
-		photos: ["113008", "113012", "113013"],
-		zh_CN: { title: "参加 BJCP 线下啤酒品评考试", date: "2026 年 9 月 19 日" },
-		en: { title: "BJCP Beer Judging Exam", date: "September 19, 2026" },
+		album: "dashibei2026",
+		photos: ["IMG_1962", "IMG_1951", "IMG_1963", "IMG_1983"],
+		zh_CN: {
+			title: "担任 2026 大师杯总决赛裁判",
+			date: "2026 年 10 月底至 11 月初 · 广州",
+		},
+		en: {
+			title: "Judging at the 2026 Master Cup Finals",
+			date: "Late October to early November 2026 · Guangzhou",
+		},
 	},
 	{
 		album: "cantillon",
@@ -32,18 +39,6 @@ const activities = [
 		},
 	},
 	{
-		album: "dashibei2026",
-		photos: ["IMG_1962", "IMG_1951", "IMG_1963", "IMG_1983"],
-		zh_CN: {
-			title: "担任 2026 大师杯总决赛裁判",
-			date: "2026 年 10 月底至 11 月初 · 广州",
-		},
-		en: {
-			title: "Judging at the 2026 Master Cup Finals",
-			date: "Late October to early November 2026 · Guangzhou",
-		},
-	},
-	{
 		album: "miccai2026",
 		photos: ["IMG_1433", "IMG_1334", "IMG_1420", "IMG_1429", "IMG_1490"],
 		zh_CN: {
@@ -56,13 +51,22 @@ const activities = [
 		},
 	},
 	{
+		album: "bjcp-taste",
+		photos: ["113008", "113012", "113013"],
+		zh_CN: { title: "参加 BJCP 线下啤酒品评考试", date: "2026 年 9 月 19 日" },
+		en: { title: "BJCP Beer Judging Exam", date: "September 19, 2026" },
+	},
+	{
 		album: "harbin-graduation",
 		photos: [
 			"443a176bd7a0ae20bea6f42c2c372786",
 			"fdf991957a38b0e796136c289142fcc4",
 		],
-		zh_CN: { title: "女朋友毕业", date: "哈尔滨" },
-		en: { title: "My Girlfriend’s Graduation", date: "Harbin" },
+		zh_CN: { title: "小傅同学毕业快乐！", date: "哈尔滨" },
+		en: {
+			title: "Congratulations on Your Graduation, Xiaofu!",
+			date: "Harbin",
+		},
 	},
 ];
 
